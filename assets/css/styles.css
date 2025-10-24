@@ -1,0 +1,422 @@
+* {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif !important;
+}
+
+/* الوضع الافتراضي (فاتح) */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+/* الوضع الداكن */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* تحسين البطاقات في الوضع الداكن */
+body.dark-mode .card {
+  background-color: rgba(30, 30, 30, 0.9);
+  color: #f1f1f1;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* navbar */
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+body.dark-mode .nav-link {
+  color: #f1f1f1 !important;
+}
+
+body.dark-mode .nav-link.active {
+  color: #ffd43b !important;
+}
+
+/* الأزرار */
+body.dark-mode .btn-primary {
+  background-color: #ffc107 !important;
+  border: none;
+  color: #000;
+}
+
+body.dark-mode .btn-secondary {
+  background-color: #333 !important;
+  color: #fff;
+}
+
+/* تحسين السويتش */
+#theme-toggle {
+  border-radius: 50%;
+  font-size: 1.2rem;
+  width: 40px;
+  height: 40px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+#theme-toggle:hover {
+  transform: scale(1.1);
+  background-color: #e9ecef;
+}
+
+body.dark-mode #theme-toggle {
+  background-color: #333;
+  color: #ffd43b;
+}
+
+
+/* ضبط الصور داخل السلايدر */
+.carousel-item img {
+  object-fit: cover;
+  height: 400px;
+}
+
+@media (max-width: 768px) {
+  #heroSlider {
+    width: 100% !important;
+  }
+
+  .carousel-item img {
+    height: 250px;
+  }
+}
+
+/* العنوان فوق السلايدر */
+.slider-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+/* تنسيق قسم الفعاليات */
+.featured-section {
+  text-align: center;
+  margin: 50px auto;
+  padding: 40px 20px;
+}
+
+.featured-section h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.event-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.badges-filter {
+  margin-bottom: 30px;
+}
+
+.badge-filter {
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 0 8px;
+  padding: 10px 15px;
+  background-color: #f1f1f1;
+  color: #333;
+  border: 1px solid #bbb;
+  transition: all 0.3s ease;
+}
+
+.badge-filter:hover,
+.badge-filter.active {
+  background-color: #212529;
+  color: #464646;
+}
+
+.card-body {
+  height: 110px !important;
+}
+
+/* ====== FOOTER MODERN DESIGN ====== */
+.footer-modern {
+  background-color: #dee2e6;
+  color: black;
+  padding: 50px 0 25px;
+  font-family: "Cairo", sans-serif;
+}
+
+.footer-modern h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.footer-modern p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.footer-modern .footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-modern .footer-links a {
+  text-decoration: none;
+  color: black;
+  transition: all 0.3s ease;
+}
+
+.footer-modern .footer-links a:hover {
+  color: #0d6efd; /* لون أزرق فاتح عند التحويم */
+  transform: translateX(-3px);
+}
+
+.footer-modern .social-icons a {
+  color: black;
+  font-size: 1.6rem;
+  margin-right: 12px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-modern .social-icons a:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
+}
+
+.footer-divider {
+  border: none;
+  height: 1px;
+  background: rgba(0, 0, 0, 0.15);
+  margin: 30px 0 20px;
+}
+
+.footer-copy {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+  .footer-modern {
+    text-align: center;
+  }
+
+  .footer-modern .social-icons a {
+    margin-right: 8px;
+  }
+
+  .footer-modern .footer-col {
+    margin-bottom: 25px;
+  }
+}
+
+/* events */
+
+.event-card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.event-img-wrapper {
+  overflow: hidden;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.event-img-wrapper img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.event-card:hover .event-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.event-content {
+  padding: 1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.event-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 0.5rem;
+}
+
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.event-meta span {
+  background-color: #e3f2fd;
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+}
+
+.event-description {
+  font-size: 0.95rem;
+  color: #495057;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.btn-details {
+  background: linear-gradient(90deg, #0d6efd, #4dabf7);
+  color: #fff;
+  border-radius: 25px;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-details:hover {
+  background: linear-gradient(90deg, #0b5ed7, #339af0);
+  transform: translateY(-2px);
+}
+
+
+/* about */
+
+/* العناوين */
+.section-title {
+  font-weight: 700;
+  font-size: 2.2rem;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: #0d6efd;
+  margin: 8px auto 0 auto;
+  border-radius: 3px;
+}
+
+/* فريق العمل */
+.team-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.team-img-wrapper {
+  overflow: hidden;
+}
+
+.team-img {
+  transition: transform 0.4s ease;
+  border-radius: 0;
+}
+
+.team-card:hover .team-img {
+  transform: scale(1.1);
+}
+
+.team-info h5 {
+  font-weight: 600;
+  color: #000;
+}
+
+.team-info p {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+/* السياسات */
+.policy-list li {
+  background-color: #fff;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  padding: 15px 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.policy-list li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.policy-list li strong {
+  color: #0d6efd;
+}
+
+
+/* event */
+
+.modern-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.modern-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+
+/* lang */
+
+.language-switch button {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 6px 12px;
+  transition: all 0.3s ease;
+}
+
+.language-switch button:hover {
+  background-color: var(--bs-primary);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.language-switch img {
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.language-switch button:hover img {
+  transform: rotate(10deg);
+}
